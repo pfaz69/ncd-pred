@@ -1,0 +1,38 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the Forecasting article and this repository."
+title: "NCD-Pred — Forecasting code (Neighborhood-Constrained VMD)"
+authors:
+  - family-names: Fazzini
+    given-names: Paolo
+  - family-names: La Tona
+    given-names: Giuseppe
+  - family-names: Montuori
+    given-names: Marco
+  - family-names: Diez
+    given-names: Matteo
+  - family-names: Di Piazza
+    given-names: Maria Carmela
+repository-code: "https://github.com/pfaz69/ncd-pred"
+license: MIT
+version: "0.1.0"
+date-released: 2025-08-13
+preferred-citation:
+  type: article
+  title: "NCD-Pred: Forecasting Multichannel Shipboard Electrical Power Demand Using Neighborhood-Constrained VMD"
+  authors:
+    - family-names: Fazzini
+      given-names: Paolo
+    - family-names: La Tona
+      given-names: Giuseppe
+    - family-names: Montuori
+      given-names: Marco
+    - family-names: Diez
+      given-names: Matteo
+    - family-names: Di Piazza
+      given-names: Maria Carmela
+  journal: Forecasting
+  year: 2025
+  volume: 7
+  issue: 3
+  start: 44
+  doi: 10.3390/forecast7030044

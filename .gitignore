@@ -1,0 +1,26 @@
+# Run outputs
+Results/
+Latex/
+Data_out/
+Granger_Results/
+*.png
+*.pdf
+*.eps
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+
+# Data (keep structure, not proprietary CSVs)
+data/**/*.csv
+data/**/*.txt
+!data/README.md
+!data/**/.gitkeep
+
+# IDE
+.idea/
+.vscode/
