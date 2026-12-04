@@ -2,6 +2,8 @@
 
 Research code for **NCD-Pred: Forecasting Multichannel Shipboard Electrical Power Demand Using Neighborhood-Constrained VMD** ([Fazzini et al., 2025](https://doi.org/10.3390/forecast7030044)).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24820139.svg)](https://doi.org/10.5281/zenodo.24820139)
+
 This repository isolates the implementation that lived under `MULTIVARIATEVMD_GI/` in [VMD-based-Studies-INM](https://github.com/pfaz69/VMD-based-Studies-INM). **NCD-Pred** corresponds to the **`NCVMD`** decomposition branch plus the shared LSTM mode-level forecasting pipeline.
 
 ## Repository layout
@@ -64,7 +66,7 @@ python3 main_mp.py --methods=VMD,MVMD,VMDMS,NCVMD
 
 ## Citation
 
-If you use this code, please cite the paper and (optionally) the software archive once a DOI is minted:
+Cite the **article** (method and evaluation):
 
 ```bibtex
 @article{fazzini2025ncdpred,
@@ -79,7 +81,21 @@ If you use this code, please cite the paper and (optionally) the software archiv
 }
 ```
 
-See also `CITATION.cff`.
+Cite the **software** (this repository / reproducibility):
+
+```bibtex
+@software{fazzini2025ncd_pred_code,
+  author       = {Fazzini, Paolo and La Tona, Giuseppe and Montuori, Marco and Diez, Matteo and Di Piazza, Maria Carmela},
+  title        = {NCD-Pred: Forecasting code (Neighborhood-Constrained {VMD})},
+  year         = {2025},
+  publisher    = {Zenodo},
+  version      = {v0.1.1},
+  doi          = {10.5281/zenodo.24820139},
+  url          = {https://github.com/pfaz69/ncd-pred}
+}
+```
+
+Software archive: [10.5281/zenodo.24820139](https://doi.org/10.5281/zenodo.24820139) · See also `CITATION.cff`.
 
 ## License
 

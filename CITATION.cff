@@ -13,9 +13,14 @@ authors:
   - family-names: Di Piazza
     given-names: Maria Carmela
 repository-code: "https://github.com/pfaz69/ncd-pred"
+repository-artifact: "https://doi.org/10.5281/zenodo.24820139"
 license: MIT
-version: "0.1.0"
+version: "0.1.1"
+doi: 10.5281/zenodo.24820139
 date-released: 2025-08-13
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.24820139
 preferred-citation:
   type: article
   title: "NCD-Pred: Forecasting Multichannel Shipboard Electrical Power Demand Using Neighborhood-Constrained VMD"
